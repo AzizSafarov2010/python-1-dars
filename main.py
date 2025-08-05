@@ -1,0 +1,7 @@
+print ("Hello")
+print ("Azizjon",4+10)
+print (286+903)
+print ("Salom!","Hello!","привет",sep= '|',end='/')
+print ("zero","one","two",sep='#')
+print ("python","html","C++",end='$')
+print ("CSS","JS")
